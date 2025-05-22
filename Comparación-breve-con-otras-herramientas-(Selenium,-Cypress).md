@@ -1,4 +1,4 @@
-# Comparativa: Playwright vs Selenium vs Cypress
+# Playwright vs Selenium vs Cypress
 
 ## Playwright
 **Creador:** Microsoft  
